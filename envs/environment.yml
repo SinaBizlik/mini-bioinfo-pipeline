@@ -1,0 +1,25 @@
+name: bio-qc-pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # ── Core language ─────────────────────────────────────
+  - python=3.11
+
+  # ── Long-read QC tool ─────────────────────────────────
+  - nanoplot=1.42.0
+
+  # ── Python scientific stack ───────────────────────────
+  - numpy>=1.24
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - scipy>=1.11
+  - seaborn>=0.13       # optional, for additional plot styles
+
+  # ── Nextflow runtime ──────────────────────────────────
+  - nextflow>=23.10
+
+  # ── Utilities ─────────────────────────────────────────
+  - pigz                # fast gzip for .fastq.gz files
+  - tqdm                # progress bars in scripts

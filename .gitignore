@@ -1,0 +1,33 @@
+# Nextflow work directories and caches
+work/
+.nextflow/
+.nextflow.log*
+
+# Results (don't commit large outputs)
+results/
+test_results/
+
+# Data files (large sequencing data)
+data/*.fastq
+data/*.fastq.gz
+data/*.bam
+data/*.sam
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Conda environments (local builds)
+envs/bio-qc-pipeline/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
